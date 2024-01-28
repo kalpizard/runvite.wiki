@@ -1,9 +1,8 @@
-Vroad Project: The Future of Goal Planning
+#  Vroad Project: The Future of Goal Planning
 
 Project Start Date: December 2, 2023
 
 Current Status: In development.
-
 
 
 VRoad is an exciting project currently in development, crafted to revolutionize how we manage our goals and daily tasks. While the application is still in the development phase, we invite you to explore it and become acquainted with its preliminary interface. This preview allows you to immerse yourself in the experience, foreseeing the significant change you will undergo in task management once the application is complete.
