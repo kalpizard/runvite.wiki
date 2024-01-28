@@ -1,6 +1,8 @@
 #  Vroad Project: The Future of Goal Planning
 
-Project Start Date: December 2, 2023
+Creator: Kevin Steven Alpizar Diaz.
+
+Project Start Date: December 2, 2023.
 
 Current Status: In development.
 
