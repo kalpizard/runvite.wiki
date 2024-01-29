@@ -13,13 +13,13 @@ cd nombre-proyecto
 npm install
 Estructura del Proyecto:
 /nombre-proyecto
-├── src
-│   ├── main.jsx
-│   ├── App.jsx
-│   └── ...
-├── public
-│   ├── index.html
-│   └── ...
-├── package.json
-└── ...
+`├── src`
+`│   ├── main.jsx`
+`│   ├── App.jsx`
+`│   └── ...`
+`├── public`
+`│   ├── index.html`
+`│   └── ...`
+`├── package.json`
+`└── ...`
 
